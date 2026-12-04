@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Datos y secretos del servidor (se generan en cada instalación)
+server/config.json
+server/data/
+server/certs/
+*.pem
